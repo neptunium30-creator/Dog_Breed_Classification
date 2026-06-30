@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+
+# Dataset (too large for GitHub)
+dataset/raw/
+dataset/processed/
+
+# Trained Models (optional - can be re-generated)
+# Uncomment these if you DON'T want to upload models
+# models/
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
